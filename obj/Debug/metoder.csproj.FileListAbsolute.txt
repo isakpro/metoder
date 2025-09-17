@@ -1,0 +1,7 @@
+C:\Users\isakr\source\repos\metoder\metoder\bin\Debug\metoder.exe.config
+C:\Users\isakr\source\repos\metoder\metoder\bin\Debug\metoder.exe
+C:\Users\isakr\source\repos\metoder\metoder\bin\Debug\metoder.pdb
+C:\Users\isakr\source\repos\metoder\metoder\obj\Debug\metoder.csproj.AssemblyReference.cache
+C:\Users\isakr\source\repos\metoder\metoder\obj\Debug\metoder.csproj.CoreCompileInputs.cache
+C:\Users\isakr\source\repos\metoder\metoder\obj\Debug\metoder.exe
+C:\Users\isakr\source\repos\metoder\metoder\obj\Debug\metoder.pdb
